@@ -12,10 +12,10 @@ require (
 	github.com/at-wat/ebml-go v0.19.4
 	github.com/autobrr/go-bdinfo v0.4.2
 	github.com/autobrr/go-mediainfo v0.8.1-0.20261020113756-56fa5814c646
-	github.com/autobrr/go-qbittorrent v1.19.0
+	github.com/autobrr/go-qbittorrent v1.20.0
 	github.com/autobrr/go-torrent v1.1.1
-	github.com/autobrr/mkbrr v1.27.1-0.20261111220256-2322f032f936
-	github.com/autobrr/rls v0.10.0
+	github.com/autobrr/mkbrr v1.30.0
+	github.com/autobrr/rls v0.11.0
 	github.com/avast/retry-go v3.0.0+incompatible
 	github.com/bluenviron/mediacommon/v2 v2.9.6
 	github.com/charmbracelet/colorprofile v0.4.3
@@ -25,7 +25,7 @@ require (
 	github.com/muesli/cancelreader v0.2.2
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c
 	github.com/spf13/cobra v1.10.2
-	github.com/spf13/pflag v1.0.9
+	github.com/spf13/pflag v1.0.10
 	golang.org/x/crypto v0.58.0
 	golang.org/x/image v0.46.0
 	golang.org/x/net v0.62.0
@@ -38,12 +38,12 @@ require (
 )
 
 require (
-	github.com/Masterminds/semver v1.5.0 // indirect
+	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/abema/go-mp4 v1.7.3 // indirect
 	github.com/asticode/go-astikit v0.30.0 // indirect
 	github.com/asticode/go-astits v1.16.0 // indirect
 	github.com/atotto/clipboard v0.1.4 // indirect
-	github.com/bmatcuk/doublestar/v4 v4.10.2 // indirect
+	github.com/bmatcuk/doublestar/v4 v4.10.4 // indirect
 	github.com/charmbracelet/harmonica v0.2.0 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20260811164956-006e29f97886 // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
